@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NBA Pulse</string>
+
+    <string name="tab_players">Jugadores</string>
+    <string name="tab_teams">Equipos</string>
+    <string name="tab_favorites">Favoritos</string>
+    <string name="tab_settings">Ajustes</string>
+
+    <string name="search_hint">Buscar jugador o equipo</string>
+    <string name="sync_progress">Descargando… %1$d/%2$d</string>
+    <string name="loading">Cargando…</string>
+    <string name="retry">Reintentar</string>
+    <string name="refresh">Actualizar</string>
+
+    <string name="error_network">Sin conexión. Revisa tu red.</string>
+    <string name="error_server">ESPN no responde. Inténtalo de nuevo.</string>
+    <string name="error_unknown">Algo salió mal.</string>
+    <string name="empty_search">No hay resultados para «%1$s».</string>
+    <string name="empty_players">No hay jugadores todavía.</string>
+
+    <!-- Pestañas de estadísticas -->
+    <string name="tab_averages">Por partido</string>
+    <string name="tab_totals">Totales</string>
+    <string name="tab_misc">Otras</string>
+    <string name="subtitle_averages">Media que consigue el jugador en cada partido.</string>
+    <string name="subtitle_totals">Suma de todo lo que ha conseguido en la temporada.</string>
+    <string name="subtitle_misc">Estadísticas avanzadas: rachas, ratios y disciplina.</string>
+
+    <string name="no_stats">Sin estadísticas de esta temporada.</string>
+    <string name="add_favorite">Añadir a favoritos</string>
+    <string name="remove_favorite">Quitar de favoritos</string>
+    <string name="back">Volver</string>
+    <string name="season_label">Temporada %1$s</string>
+
+    <!-- Métricas: nombre en español -->
+    <string name="stat_gp">Partidos jugados</string>
+    <string name="stat_gs">Partidos como titular</string>
+    <string name="stat_min">Minutos</string>
+    <string name="stat_fg">Tiros de campo</string>
+    <string name="stat_fg_pct">Acierto en tiros de campo</string>
+    <string name="stat_3pt">Triples</string>
+    <string name="stat_3p_pct">Acierto en triples</string>
+    <string name="stat_ft">Tiros libres</string>
+    <string name="stat_ft_pct">Acierto en tiros libres</string>
+    <string name="stat_or">Rebotes ofensivos</string>
+    <string name="stat_dr">Rebotes defensivos</string>
+    <string name="stat_reb">Rebotes</string>
+    <string name="stat_ast">Asistencias</string>
+    <string name="stat_blk">Tapones</string>
+    <string name="stat_stl">Robos</string>
+    <string name="stat_pf">Faltas personales</string>
+    <string name="stat_to">Pérdidas</string>
+    <string name="stat_pts">Puntos</string>
+    <string name="stat_dd2">Dobles-dobles</string>
+    <string name="stat_td3">Triples-dobles</string>
+    <string name="stat_dq">Expulsiones por faltas</string>
+    <string name="stat_eject">Expulsiones</string>
+    <string name="stat_tech">Faltas técnicas</string>
+    <string name="stat_flag">Faltas flagrantes</string>
+    <string name="stat_ast_to">Asistencias por pérdida</string>
+    <string name="stat_stl_to">Robos por pérdida</string>
+    <string name="stat_sc_eff">Eficiencia anotadora</string>
+    <string name="stat_sh_eff">Eficiencia de tiro</string>
+
+    <!-- Aclaraciones cortas bajo cada métrica -->
+    <string name="hint_per_game">por partido</string>
+    <string name="hint_season">en toda la temporada</string>
+    <string name="hint_pair">anotados de intentados</string>
+    <string name="hint_ratio">ratio</string>
+    <string name="hint_times">veces</string>
+    <string name="hint_index">índice</string>
+    <string name="hint_percentage">porcentaje</string>
+    <string name="roster_empty">Plantilla no disponible.</string>
+
+    <string name="favorites_empty">Tu lista está vacía. Marca jugadores con el corazón.</string>
+    <string name="explore">Explorar jugadores</string>
+
+    <string name="settings_title">Ajustes</string>
+    <string name="settings_theme">Tema</string>
+    <string name="theme_system">Sistema</string>
+    <string name="theme_light">Claro</string>
+    <string name="theme_dark">Oscuro</string>
+    <string name="settings_data">Datos</string>
+    <string name="last_sync">Última sincronización: %1$s</string>
+    <string name="never_synced">Nunca sincronizado</string>
+    <string name="refresh_catalog">Actualizar catálogo</string>
+    <string name="syncing">Sincronizando…</string>
+    <string name="clear_stats">Borrar estadísticas</string>
+</resources>
